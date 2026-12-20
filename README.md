@@ -22,6 +22,12 @@ In this paper, a novel Contextual Background Attack (CBA) framework is proposed 
 
 Prepare necessary files, such as model weights and related config files, and change the path as yours.
 
+Pretrained aerial detectors: 
+
+* Link: https://pan.baidu.com/s/10ZaPJbaqap-zLIErsSsuow?pwd=f78v 
+
+* Extraction code: f78v
+
 Then run
 
 * python train_patch_A3_mmdetection.py
